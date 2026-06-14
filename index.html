@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Supercar X</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🏎️ Supercar X Showcase</h1>
+        <p>Experience Speed & Luxury</p>
+    </header>
+
+
+    <section class="hero">
+
+        <div class="road"></div>
+
+        <div class="car-container">
+            <img id="car" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="Supercar">
+        </div>
+
+
+        <div class="colors">
+
+            <button onclick="changeColor('red')"></button>
+            <button onclick="changeColor('blue')"></button>
+            <button onclick="changeColor('yellow')"></button>
+            <button onclick="changeColor('white')"></button>
+
+        </div>
+
+    </section>
+
+
+    <section class="specs">
+
+        <h2>📊 Car Specifications</h2>
+
+
+        <div class="box">
+            <h3>Engine</h3>
+            <p>V12 Twin Turbo</p>
+        </div>
+
+
+        <div class="box">
+            <h3>Top Speed</h3>
+            <p>380 km/h</p>
+        </div>
+
+
+        <div class="box">
+            <h3>Power</h3>
+            <p>900 HP</p>
+        </div>
+
+
+        <div class="box">
+            <h3>0-100</h3>
+            <p>2.5 Seconds</p>
+        </div>
+
+
+    </section>
+
+
+    <section class="price">
+
+        <h2>💰 Price Comparison</h2>
+
+
+        <div class="card">
+
+            <h3>Ferrari</h3>
+            <p>₹6 Crore</p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Lamborghini</h3>
+            <p>₹5 Crore</p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Bugatti</h3>
+            <p>₹30 Crore</p>
+
+        </div>
+
+
+    </section>
+
+    <section class="controls">
+
+        <h2>🔥 Engine Control Center</h2>
+
+        <button onclick="startEngine()">
+            🚀 Start Engine
+        </button>
+
+        <button onclick="launchCar()">
+            🏁 Launch Race
+        </button>
+
+        <p id="status">
+            Engine Status: OFF
+        </p>
+
+    </section>
+
+    <section class="speed-box">
+
+        <h2>🏎 Speed Control</h2>
+
+
+        <input type="range" min="0" max="400" value="0" id="speed" oninput="changeSpeed()">
+
+
+        <h1>
+            <span id="speedValue">0</span> KM/H
+        </h1>
+
+
+        <div class="meter">
+            <div id="needle"></div>
+        </div>
+
+    </section>
+
+    <section class="gallery">
+
+        <h2>
+            🏆 Luxury Garage
+        </h2>
+
+
+        <img id="garage" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900">
+
+
+        <div>
+
+            <button onclick="previousCar()">
+                ⬅
+            </button>
+
+
+            <button onclick="nextCar()">
+                ➡
+            </button>
+
+        </div>
+
+
+    </section>
+
+    <section class="ranking">
+
+
+        <h2>
+            🏆 Top Supercar Ranking
+        </h2>
+
+
+        <table>
+
+            <tr>
+                <th>Car</th>
+                <th>Speed</th>
+                <th>Price</th>
+            </tr>
+
+
+            <tr>
+                <td>Bugatti Chiron</td>
+                <td>490 KM/H</td>
+                <td>₹30 Cr</td>
+            </tr>
+
+
+            <tr>
+                <td>Koenigsegg Jesko</td>
+                <td>480 KM/H</td>
+                <td>₹25 Cr</td>
+            </tr>
+
+
+            <tr>
+                <td>Ferrari SF90</td>
+                <td>340 KM/H</td>
+                <td>₹7 Cr</td>
+            </tr>
+
+
+        </table>
+
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,336 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+
+body{
+background:black;
+color:white;
+overflow-x:hidden;
+}
+
+
+/* Header */
+
+header{
+text-align:center;
+padding:30px;
+}
+
+
+h1{
+font-size:45px;
+color:#ff0000;
+text-shadow:0 0 20px red;
+}
+
+
+/* Hero */
+
+.hero{
+height:70vh;
+position:relative;
+overflow:hidden;
+}
+
+
+/* Racing Road */
+
+.road{
+position:absolute;
+bottom:0;
+width:200%;
+height:120px;
+
+background:
+repeating-linear-gradient(
+90deg,
+#222 0 60px,
+white 60px 80px
+);
+
+animation:road 1s linear infinite;
+}
+
+
+@keyframes road{
+
+from{
+transform:translateX(0);
+}
+
+to{
+transform:translateX(-100px);
+}
+
+}
+
+
+/* Car */
+
+.car-container{
+text-align:center;
+padding-top:80px;
+}
+
+
+#car{
+width:650px;
+transition:.7s;
+filter:drop-shadow(0 0 30px red);
+}
+
+
+#car:hover{
+transform:
+rotateY(25deg)
+rotateX(10deg)
+scale(1.1);
+}
+
+
+/* Color Buttons */
+
+.colors{
+margin-top:20px;
+text-align:center;
+}
+
+
+.colors button{
+width:35px;
+height:35px;
+border-radius:50%;
+border:none;
+cursor:pointer;
+margin:10px;
+}
+
+
+.colors button:nth-child(1){
+background:red;
+}
+
+.colors button:nth-child(2){
+background:blue;
+}
+
+.colors button:nth-child(3){
+background:yellow;
+}
+
+.colors button:nth-child(4){
+background:white;
+}
+
+
+/* Specifications */
+
+.specs,
+.price{
+padding:60px;
+text-align:center;
+}
+
+
+.box,
+.card{
+display:inline-block;
+width:220px;
+padding:25px;
+margin:20px;
+
+background:#111;
+border-radius:20px;
+
+box-shadow:
+0 0 20px red;
+
+transition:.5s;
+}
+
+
+.box:hover,
+.card:hover{
+
+transform:
+translateY(-15px)
+scale(1.05);
+
+}
+
+
+/* Mobile */
+
+@media(max-width:700px){
+
+#car{
+width:90%;
+}
+
+h1{
+font-size:30px;
+}
+
+}
+
+
+/* Glass Control */
+
+.controls,
+.speed-box,
+.gallery,
+.ranking{
+
+margin:60px auto;
+width:80%;
+padding:30px;
+
+background:rgba(255,255,255,.1);
+
+backdrop-filter:blur(15px);
+
+border-radius:25px;
+
+box-shadow:
+0 0 30px red;
+
+text-align:center;
+
+}
+
+
+/* Buttons */
+
+.controls button,
+.gallery button{
+
+padding:15px 25px;
+
+margin:15px;
+
+font-size:18px;
+
+background:red;
+
+color:white;
+
+border:none;
+
+border-radius:30px;
+
+cursor:pointer;
+
+transition:.5s;
+
+}
+
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+
+/* Speed Slider */
+
+#speed{
+
+width:70%;
+
+}
+
+
+#speedValue{
+
+color:red;
+
+}
+
+
+/* Meter */
+
+.meter{
+
+height:200px;
+
+width:200px;
+
+border:10px solid red;
+
+border-radius:50%;
+
+margin:20px auto;
+
+position:relative;
+
+}
+
+
+#needle{
+
+height:80px;
+
+width:5px;
+
+background:white;
+
+position:absolute;
+
+bottom:50%;
+
+left:48%;
+
+transform-origin:bottom;
+
+transition:.5s;
+
+}
+
+
+/* Garage */
+
+#garage{
+
+width:80%;
+
+border-radius:20px;
+
+box-shadow:0 0 25px red;
+
+transition:.5s;
+
+}
+
+
+#garage:hover{
+
+transform:scale(1.05);
+
+}
+
+
+/* Table */
+
+table{
+
+width:100%;
+
+color:white;
+
+border-collapse:collapse;
+
+}
+
+
+td,th{
+
+border:1px solid red;
+
+padding:15px;
+
+}
